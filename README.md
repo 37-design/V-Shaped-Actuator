@@ -49,6 +49,6 @@ python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-Supply the original Excel data as described in [data/README.md](data/README.md). Supply original trusted search caches if available, as described in [models/README.md](models/README.md). Open the notebook and select the Python environment just created. Run cells in order only if recomputation is desired. In Google Colab, upload the original notebook and supply the dataset ZIP when prompted; the notebook includes package checks. For cache reuse, put the cache files in a location searched by the notebook.
+ In Google Colab, upload the original notebook and supply the dataset ZIP when prompted; the notebook includes package checks. For cache reuse, put the cache files in a location searched by the notebook.
 
 
