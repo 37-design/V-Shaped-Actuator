@@ -21,7 +21,7 @@ RMSE and MAE in this table refer to dimensionless force. The saved dimensional t
 
 ## Repository contents
 
-- [`V_beam_PR_SR_executed_(10) (2).ipynb`](<V_beam_PR_SR_executed_(10) (2).ipynb>): original executed notebook, unchanged, with code, Markdown and saved outputs.
+- [`V_beam_PR_SR_.ipynb`](<V_beam_PR_SR_.ipynb>): original executed notebook, unchanged, with code, Markdown and saved outputs.
 - `requirements.txt`: Python dependencies and local notebook interface.
 - `data/`: original data access and placement instructions.
 - `results/`: extracted figures (20 embedded images), displayed text, equation, metrics and split.
