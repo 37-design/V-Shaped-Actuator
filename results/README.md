@@ -1,0 +1,5 @@
+# Archived results
+
+All files here are derived from existing saved notebook outputs, without executing code cells. `notebook_outputs/` preserves available textual output by zero-based cell index, including the printed analytical comparisons, search histories, coefficient excerpts and final output-file listing. `figures/` contains original embedded images. `design_register_displayed.csv`, `data_splits/split_567.json` and `metrics_all_splits_displayed.csv` transcribe the displayed tables; numerical precision is limited to the displayed values. `discovered_equation_displayed.txt` preserves the printed symbolic equation and polynomial excerpt, not full-precision model parameters. `performance_displayed.txt` retains the printed comparison.
+
+The notebook reports writing additional CSVs and pickle files during its original run (see cell 151). Those external files were not attached and cannot be recovered byte-for-byte from the notebook. This archive does not claim to contain them. The original notebook remains the authoritative source.
