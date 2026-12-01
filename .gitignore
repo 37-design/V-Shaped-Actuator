@@ -1,0 +1,22 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.pytest_cache/
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.xlsx
+# Generated during notebook execution (archive snapshots are in results/)
+/outputs/
+/data_unzipped/
+/sr_*.pkl
+/design_register.csv
+/split_interior.json
+# Local archives
+/*.zip
