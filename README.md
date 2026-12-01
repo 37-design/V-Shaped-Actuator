@@ -24,7 +24,6 @@ RMSE and MAE in this table refer to dimensionless force. The saved dimensional t
 - [`V_beam_PR_SR_executed_(10) (2).ipynb`](<V_beam_PR_SR_executed_(10) (2).ipynb>): original executed notebook, unchanged, with code, Markdown and saved outputs.
 - `requirements.txt`: Python dependencies and local notebook interface.
 - `data/`: original data access and placement instructions.
-- `models/`: original model-cache placement instructions.
 - `results/`: extracted figures (20 embedded images), displayed text, equation, metrics and split.
 - `NOTEBOOK_SHA256.txt`: checksum for verifying the original file.
 - `.gitignore`: temporary files and regenerated outputs excluded.
@@ -50,14 +49,6 @@ python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-Supply the original Excel data as described in [data/README.md](data/README.md). Supply original trusted search caches if available as described in [models/README.md](models/README.md). Open the notebook and select the Python environment just created. Run cells in order only if recomputation is desired. In Google Colab, upload the original notebook and supply the dataset ZIP when prompted; the notebook includes package checks. For cache reuse, put the cache files in a location searched by the notebook.
+Supply the original Excel data as described in [data/README.md](data/README.md). Supply original trusted search caches if available, as described in [models/README.md](models/README.md). Open the notebook and select the Python environment just created. Run cells in order only if recomputation is desired. In Google Colab, upload the original notebook and supply the dataset ZIP when prompted; the notebook includes package checks. For cache reuse, put the cache files in a location searched by the notebook.
 
-**Important:** the supplied notebook sets `RUN_SEARCH = False`, but missing caches trigger fresh symbolic searches. Polynomial fitting and other calculations still run even with caches present. Full execution is not necessary for reviewing the submitted results and may take substantial compute time. Only NumPy 2.4.6 and pandas 2.2.3 versions are recorded; exact versions of the other dependencies and the original runtime are unknown. Full numerical reproducibility has not been verified because the original Excel files and pickle caches were not supplied and the notebook was not run.
 
-## Notebook integrity
-
-The notebook is copied byte-for-byte, retaining its original filename. SHA-256: `1b576564a0a2a7863591ad9e3f130bc1b7d95f768ed172a8238f68b7804e4f1b`. To verify, run `sha256sum -c NOTEBOOK_SHA256.txt` on systems with that utility, or use PowerShell `Get-FileHash -Algorithm SHA256` on the notebook and compare the digest.
-
-## Submission
-
-Extract the ZIP and upload the contents of the repository root to GitHub, including `.gitignore`. Add original data and caches only if available and permitted to share. No license is assigned here because no licensing instructions were supplied.
