@@ -1,0 +1,16 @@
+3. SENSITIVITY of the two fitted models
+
+Scramble one input at a time across the test rows and measure how much
+the error grows. An input a model ignores cannot be disturbed.
+
+input               symbolic         polynomial
+Delta                1009.0%             942.6%
+Q                     565.9%             480.0%
+lam                    97.3%              73.1%
+beta                    0.0%              -8.3%
+V2bar                  79.0%              24.3%
+
+The symbolic model is exactly insensitive to beta, because beta is
+not in the equation. The polynomial, given every monomial and no
+structural guidance, assigns it a small non-zero sensitivity: it has
+fitted a little noise through a variable that carries no signal.

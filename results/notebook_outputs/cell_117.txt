@@ -1,0 +1,33 @@
+Per-actuator error on the seven independent test designs
+(RMSE in dimensionless Fbar; "%peak" normalises by that design's own
+ peak |Fbar|, so designs of very different stiffness are comparable)
+
+         length   stability     Q     lam  V_volt  peak_Fbar  RMSE_PR  pctpeak_PR  RMSE_SR  pctpeak_SR  RMSE_analytical  pctpeak_analytical
+design                                                                                                                                     
+1       slender  monostable  2.65   85.84    0.90    2746.48    59.41        2.16    31.71        1.15            12.44                0.45
+3       slender    bistable  3.92  129.37    1.28    4816.13   231.22        4.80    58.52        1.22            27.66                0.57
+6        stocky  monostable  1.47   22.31    4.81    1121.16    18.64        1.66    26.17        2.33            28.32                2.53
+20      slender  monostable  1.80   75.62    8.01    1332.51    25.56        1.92    55.24        4.15           598.08               44.88
+21          mid  monostable  1.79   53.06    6.40    1499.90    14.47        0.96    39.25        2.62           220.89               14.73
+29      slender    bistable  4.84  112.32    5.12    6400.47   189.25        2.96   127.08        1.99           400.97                6.26
+62          mid    bistable  4.39   34.30    4.73    4300.19    77.84        1.81   260.85        6.07           303.15                7.05
+
+the same errors in micronewtons (dimensional), with each design's peak
+        peak_f_uN  RMSEuN_PR  RMSEuN_SR  RMSEuN_analytical
+design                                                    
+1         35922.0      777.0      414.8              162.8
+3         11762.7      564.7      142.9               67.6
+6        837887.0    13927.5    19559.8            21167.1
+20        10210.7      195.8      423.3             4583.0
+21       107256.0     1034.4     2806.4            15795.5
+29        41215.2     1218.6      818.3             2582.0
+62       961262.2    17401.4    58310.1            67766.0
+
+median over the seven: PR 1.92%   SR 2.33%   analytical 6.26%
+
+Mechanical characteristics, median absolute error over the seven
+            peak_force_pct  peak_pos_abs  init_stiff_pct
+model                                                   
+PR                    2.75           0.0           11.59
+SR                    2.34           0.0           24.37
+analytical           14.75           0.0            8.03

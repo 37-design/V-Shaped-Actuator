@@ -1,0 +1,2 @@
+selection rule : one standard error, over 7 validation designs
+tie-break      : the simplest candidate inside the band

@@ -1,0 +1,3 @@
+binary operators : ['+', '-', '*', '/']
+unary operators  : ['sq', 'cube', 'inv']
+terminals        : ['Delta', 'Q', 'lam', 'beta', 'V2bar'] + real constants

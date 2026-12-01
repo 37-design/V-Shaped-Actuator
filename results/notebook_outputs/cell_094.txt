@@ -1,0 +1,24 @@
+<Figure size 1650x473 with 4 Axes>
+Panel (c) is the point of the whole step. Training loss falls
+monotonically with size -- it reaches its minimum at 26 nodes,
+the largest expression on the front -- while validation error
+bottoms out at 26 nodes and does not improve after that.
+Selecting on the training curve would therefore pick the biggest
+expression available, every time, which is why the selection is
+made on the validation curve and the two are drawn together here.
+
+the front, simplest first:
+
+ complexity     loss   val_rmse                                              equation
+          1 0.737606 589.307172                                                     Q
+          2 0.730264 577.253666                                             square(Q)
+          3 0.596342 456.329421                                           (Q * Delta)
+          4 0.441413 314.363723                                     (Q * cube(Delta))
+          5 0.331219 148.743661                             square((cube(Delta) * Q))
+          6 0.306820 141.157355                        square(((Delta + -1.341) * Q))
+          7 0.330978 148.469001                       (Q - square((cube(Delta) * Q)))
+          8 0.279162 134.387214               square(((Delta + -1.339) * (Q - -0.7)))
+          9 0.302846 128.656748      (square(Delta) * ((Delta + -1.716) * square(Q)))
+         10 0.264081  86.966583  ((-0.9001 + Delta) * ((-1.721 + Delta) * square(Q)))
+         11 0.262985  95.117321      ((((Delta - 0.8823) * (Delta - 1.752)) * Q) * Q)
+         12 0.254040  92.822103 ((Q + Delta) - square(((1.286 - Delta) * (Q + 0.7))))

@@ -1,0 +1,2 @@
+<Figure size 1606x462 with 3 Axes>
+peak |f| spans 586 to 6.72e+06 uN -- a factor of 11461 across the dataset

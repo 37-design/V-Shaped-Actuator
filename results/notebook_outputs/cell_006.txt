@@ -1,0 +1,11 @@
+tidy table: 5250 rows = 70 designs x 75 sweep points
+
+both header conventions, both read correctly:
+  S1f.xlsx    ['L_um', 't_um', 'b_um', 'h_um', 'V_volt', 'd_um', 'f_uN']
+  Sf60.xlsx   ['L (µm)', 't (µm)', 'b (µm)', 'h (µm)', 'v (V)', 'd_um', 'f_uN']
+
+ beam  L_um  t_um  b_um  h_um  V_volt     d_um         f_uN
+    1 592.3   6.9  32.1  18.3     0.9 0.000000 6.600178e-07
+    1 592.3   6.9  32.1  18.3     0.9 0.618243 6.423109e+02
+    1 592.3   6.9  32.1  18.3     0.9 1.236486 1.214899e+03
+    1 592.3   6.9  32.1  18.3     0.9 1.854730 1.719753e+03

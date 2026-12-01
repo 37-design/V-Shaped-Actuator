@@ -1,0 +1,14 @@
+<Figure size 1232x451 with 3 Axes>
+Numerical conditioning
+   kappa(Z) runs from 3.29e+00 at degree 2 to 1.47e+18 at degree 10.
+   It first exceeds 1/eps = 4.50e+15 at degree 5, so from that degree
+   on an unregularised solve has no significant digits left.
+
+Collinearity of the basis
+   At degree 3, 1% of column pairs exceed |r| = 0.9 and the largest
+   off-diagonal correlation is 0.9809.
+   Step 1.7 found the design PARAMETERS nearly independent, every
+   variance inflation factor near 1. Their monomials are the opposite.
+   The collinearity is created by the polynomial basis itself, not
+   inherited from the simulation campaign, so no better choice of
+   inputs removes it -- only regularisation does.

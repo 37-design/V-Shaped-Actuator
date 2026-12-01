@@ -1,0 +1,19 @@
+constrained model at degree 5, alpha 10
+
+   design-matrix columns   126
+   fitted coefficients     126  (no intercept, by construction)
+   condition number        5.575e+16
+
+first six design-matrix column names:
+    Delta
+    Delta * (Delta_s)
+    Delta * (Q_s)
+    Delta * (lam_s)
+    Delta * (beta_s)
+    Delta * (V2bar_s)
+
+prediction at Delta = 0 over the 7 held-out designs:
+   max |Fbar| = 0
+
+That value is not merely small. It is zero, bit for bit, and would
+remain zero for any coefficient vector the solver could return.

@@ -1,0 +1,8 @@
+Levenberg-Marquardt on the constants inside one tree
+
+   before : ((Q * square((Delta + -0.5))) + 0)           loss 0.45974
+   after  : ((Q * square((Delta + -1.335))) + -8.189e+05) loss 0.35203
+
+   constants [-0.5  0. ]  ->  [-1.334700e+00 -8.189212e+05]
+   loss reduced by 23.4 %
+   residual evaluations: 48

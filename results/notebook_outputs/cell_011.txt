@@ -1,0 +1,16 @@
+designs whose simulated force reverses sign: 12 of 70
+
+Each candidate threshold on Q = h/t, scored against that observation:
+
+threshold    TP    FP    FN    TN   accuracy       F1
+    2.000    11    13     1    45      0.800    0.611
+    2.310    11     6     1    52      0.900    0.759
+    2.500    10     5     2    53      0.900    0.741
+    3.000     9     2     3    56      0.929    0.783
+    3.100     9     0     3    58      0.957    0.857
+    3.200     9     0     3    58      0.957    0.857
+    3.500     8     0     4    58      0.943    0.800
+    4.000     5     0     7    58      0.900    0.588
+    4.500     3     0     9    58      0.871    0.400
+
+threshold that best matches this dataset: Q = 3.10 (accuracy 0.957)

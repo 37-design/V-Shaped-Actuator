@@ -1,0 +1,10 @@
+SELECTED EQUATION — physics-constrained symbolic regression
+
+   Fbar = Delta * [ -51.0355 * ((Q + (((Delta + -1.188) / lam) * V2bar)) - square(((Delta +
+   -1.266) * (Q - ((9.694 / lam) - 1.161))))) +185.638 ]
+
+   complexity: 22 nodes, plus the two fitted scaling numbers
+   variables used  : ['Delta', 'Q', 'V2bar', 'lam']
+   variables absent: ['beta']
+   operator counts : {'-': np.int64(3), '+': np.int64(3), '*': np.int64(2), '/': np.int64(2), 'sq': np.int64(1)}
+   constants       : [-1.18801, -1.26641, 9.69418, 1.16067]

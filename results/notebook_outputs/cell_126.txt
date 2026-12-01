@@ -1,0 +1,18 @@
+median per-design NRMSE on held-out designs, by category
+
+stratum     monotonic-mid  monotonic-slender  monotonic-stocky  snap-through-mid  snap-through-slender
+model                                                                                                 
+polynomial         0.0096             0.0204            0.0166            0.0181                0.0388
+symbolic           0.0262             0.0265            0.0233            0.0607                0.0160
+
+by observed behaviour:
+
+snap        monotonic  snap-through
+model                              
+polynomial     0.0179        0.0296
+symbolic       0.0248        0.0199
+
+worst design for each model:
+     model  design              stratum     Q     lam  NRMSE
+polynomial       3 snap-through-slender 3.921 129.368  0.048
+  symbolic      62     snap-through-mid 4.387  34.296  0.061

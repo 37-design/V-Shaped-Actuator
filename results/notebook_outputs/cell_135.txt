@@ -1,0 +1,27 @@
+Both models trained on interior designs only
+
+            interp_R2  interp_NRMSE  extrap_R2  extrap_NRMSE  R2_drop
+model                                                                
+Polynomial      0.993        0.0317    -2.2483        0.0786   3.2413
+Symbolic        0.990        0.0399     0.9219        0.0469   0.0680
+
+interp_* : interior designs the model did not see (interpolation)
+extrap_* : the hull anchors, outside the training range (extrapolation)
+
+Read the R2 columns. Both models lose accuracy outside the hull, which
+is the expected and unavoidable cost of extrapolation. The per-design
+NRMSE does not rise in step, because it divides each curve's error by
+that curve's own peak force, and several anchors are very stiff — so a
+large absolute error is still a modest fraction of a large peak. The
+two measures answer different questions and both are reported.
+
+per-anchor error (median NRMSE across the curve):
+
+    Polynomial  Symbolic        extreme held
+23       0.077     0.047               Q min
+24       0.087     0.037            beta max
+28       5.064     0.673  lam max, V2bar max
+33       0.024     0.023            beta min
+43       0.052     0.039               Q max
+52       0.079     0.100           V2bar min
+58       0.160     0.168             lam min

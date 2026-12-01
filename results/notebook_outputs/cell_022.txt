@@ -1,0 +1,18 @@
+Pearson correlation between design parameters
+
+         L_um   t_um   b_um   h_um  V_volt
+L_um    1.000 -0.042 -0.027  0.201  -0.051
+t_um   -0.042  1.000 -0.044  0.063  -0.015
+b_um   -0.027 -0.044  1.000  0.100   0.161
+h_um    0.201  0.063  0.100  1.000   0.036
+V_volt -0.051 -0.015  0.161  0.036   1.000
+
+largest absolute off-diagonal Pearson correlation: 0.201
+largest absolute off-diagonal Spearman correlation: 0.221
+
+variance inflation factors (1 = independent, >5 = problematic):
+   L_um       1.05
+   t_um       1.01
+   b_um       1.04
+   h_um       1.06
+   V_volt     1.03

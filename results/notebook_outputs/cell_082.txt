@@ -1,0 +1,10 @@
+<Figure size 1584x451 with 3 Axes>
+Constant 0 moves from -0.500 to -1.335: it is the root of the
+(Delta + c)^2 factor, and the optimiser places it close to where the
+snap-through dip actually sits. The deep excursions are rejected
+steps, visible because the axis is symlog.
+
+The jagged early portion of (a) is the damping parameter adapting:
+rejected steps raise mu and shorten the next step, accepted steps
+lower it. Once near the minimum, Gauss-Newton behaviour takes over
+and the cost drops quickly to its final value.

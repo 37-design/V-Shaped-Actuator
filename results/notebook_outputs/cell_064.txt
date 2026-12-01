@@ -1,0 +1,5 @@
+<Figure size 1650x462 with 3 Axes>
+Panel (c) is a design the models have never seen. The low-degree curve
+is too stiff to follow the response at all; the unregularised
+high-degree curve departs wildly once it leaves the training designs;
+the selected model tracks the simulation.

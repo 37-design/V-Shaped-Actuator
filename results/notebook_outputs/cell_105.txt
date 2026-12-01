@@ -1,0 +1,15 @@
+check                                                    result
+----------------------------------------------------------------------------
+identical train / validation / test design lists         yes — one SPLIT for both
+  design counts                                          56 / 7 / 7 designs
+test designs used in any model selection                 no
+  polynomial: degree and alpha chosen on                 validation
+  symbolic: expression and node cap chosen on            validation
+input scaling fitted on                                  training designs only
+same target definition                                   Fbar for both
+same physical constraint                                 F(Delta=0) = 0, exact in both
+same metrics on identical rows                           R2, RMSE, MAE
+random seeds documented                                  SEED=0; GP seeds 1000-1005
+
+   Constrained polynomial     predicts 525 test rows, all finite: True
+   Constrained symbolic       predicts 525 test rows, all finite: True

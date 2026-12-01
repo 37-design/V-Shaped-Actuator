@@ -1,0 +1,27 @@
+VERIFICATION OF THE DATASET SPLIT
+  [PASS] training holds 56 designs (need 56)
+  [PASS] validation holds 7 designs (need 7)
+  [PASS] test holds 7 designs (need 7)
+  [PASS] all 70 designs appear exactly once
+  [PASS] the ids are exactly SF1-SF70
+  [PASS] no design appears in two sets
+  [PASS] all 7 hull anchors are in training
+  [PASS] train contains stocky  designs (20)
+  [PASS] train contains mid     designs (19)
+  [PASS] train contains slender designs (17)
+  [PASS] train contains bistable designs   (4)
+  [PASS] train contains monostable designs (52)
+  [PASS] val   contains stocky  designs (3)
+  [PASS] val   contains mid     designs (2)
+  [PASS] val   contains slender designs (2)
+  [PASS] val   contains bistable designs   (2)
+  [PASS] val   contains monostable designs (5)
+  [PASS] test  contains stocky  designs (1)
+  [PASS] test  contains mid     designs (2)
+  [PASS] test  contains slender designs (4)
+  [PASS] test  contains bistable designs   (3)
+  [PASS] test  contains monostable designs (4)
+  [PASS] observations add up: 4200 + 525 + 525 = 5250 of 5250 rows
+
+ALL CHECKS PASSED
+split written to split_567.json (seed = 0, fully reproducible)

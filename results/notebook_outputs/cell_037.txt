@@ -1,0 +1,17 @@
+length-class boundaries, the tertiles of lambda = L/t:
+   stocky  : lambda <= 29.15
+   mid     : 29.15 < lambda <= 61.93
+   slender : lambda >  61.93
+stability screen: bistable when Q >= 3.2, monostable otherwise
+
+hull anchors, reserved for training: [23, 24, 28, 33, 43, 52, 58]
+
+length class x stability class, all 70 designs:
+stab_class    bistable  monostable
+length_class                      
+mid                  3          20
+slender              6          17
+stocky               0          24
+
+The stocky x bistable cell is empty: 0 of 70 designs. No split can
+populate it. Every other combination is present in training.

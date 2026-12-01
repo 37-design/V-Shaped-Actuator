@@ -1,0 +1,7 @@
+                           R2       RMSE       MAE       RMSE_uN       MAE_uN  median_NRMSE  worst_NRMSE  worst_design
+constrained symbolic                                                                                                  
+train                 0.97776   70.86613  39.86612   82678.54163  25131.72270       0.03505      0.38183          28.0
+val                   0.99273   68.05942  42.98710  122768.91705  49893.49797       0.03013      0.10463          12.0
+test                  0.98477  115.82011  64.29009   23273.42145   8204.25203       0.02334      0.06066          62.0
+
+Fbar at Delta = 0 on held-out designs: 0  (exact, by construction)

@@ -1,0 +1,29 @@
+Does each model produce a negative-stiffness region, by test design?
+(a region means >= 3 consecutive points with Kbar < 0 whose depth
+ exceeds 2% of that design's peak |Kbar|; ground truth is whether
+ the ANSYS force actually reverses sign)
+
+    ANSYS reverses  FEA K<0  PR K<0  SR K<0  analytical K<0
+1            False     True    True    True            True
+3             True     True    True    True            True
+6            False    False   False   False            True
+20           False     True    True    True            True
+21           False     True    True    True            True
+29            True     True    True    True            True
+62            True     True    True    True            True
+
+   PR          agrees with the FEA on the presence of negative stiffness in 100% of designs
+   SR          agrees with the FEA on the presence of negative stiffness in 100% of designs
+   analytical  agrees with the FEA on the presence of negative stiffness in  86% of designs
+
+Initial stiffness Kbar(0), and the most negative slope reached:
+
+model      FEA      PR      SR  analytical
+design                                    
+1       1453.6  1296.9  1114.9      1439.0
+3       2971.4  2297.4  1938.7      2862.3
+6        553.1   612.6   507.3       535.8
+20      1252.0  1186.2   932.7      -627.4
+21       891.4   859.1   784.4       333.9
+29      4829.7  2998.1  2779.9      -629.7
+62      3222.7  1933.7  2145.3      3561.6

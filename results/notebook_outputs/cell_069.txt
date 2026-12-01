@@ -1,0 +1,31 @@
+SELECTED — physics-constrained polynomial
+   degree 5, ridge alpha 10, 126 fitted coefficients
+   condition number of its design matrix: 5.575e+16
+
+the 14 largest coefficients:
+
+                         term  coefficient
+          Delta * (Delta_s^2)   170.424519
+      Delta * (Delta_s^2 Q_s)   136.643475
+                        Delta   100.373056
+    Delta * (Delta_s V2bar_s)   -60.646399
+                Delta * (Q_s)   -36.463937
+            Delta * (V2bar_s)   -32.615714
+    Delta * (Delta_s^2 lam_s)    29.537288
+          Delta * (Delta_s^3)   -27.593594
+    Delta * (Delta_s lam_s^2)   -23.103098
+  Delta * (Delta_s^2 V2bar_s)    23.044685
+Delta * (Delta_s Q_s lam_s^2)   -22.532126
+      Delta * (Delta_s lam_s)   -22.322348
+Delta * (Delta_s^2 Q_s lam_s)    20.497010
+              Delta * (lam_s)   -20.200879
+
+the fitted equation, leading terms:
+
+   Fbar = +170.4 Delta * (Delta_s^2) +136.6 Delta * (Delta_s^2 Q_s) +100.4 Delta -60.65 Delta *
+   (Delta_s V2bar_s) -36.46 Delta * (Q_s) -32.62 Delta * (V2bar_s) +29.54 Delta * (Delta_s^2
+   lam_s) -27.59 Delta * (Delta_s^3) -23.1 Delta * (Delta_s lam_s^2) +23.04 Delta * (Delta_s^2
+   V2bar_s)  + 116 further terms
+
+("_s" marks a standardised input; the leading Delta is the raw
+ envelope that enforces the boundary condition.)

@@ -1,0 +1,26 @@
+Z for the constrained model at degree 3:  4200 rows x 21 columns
+   1 envelope term + 5 linear + 5 squares + 10 cross terms
+
+the first eight column names:
+    Delta
+    Delta * (Delta)
+    Delta * (Q)
+    Delta * (lam)
+    Delta * (beta)
+    Delta * (V2bar)
+    Delta * (Delta^2)
+    Delta * (Delta Q)
+
+--- the first three rows of Z, first five columns ---
+                             col 0       col 1       col 2       col 3       col 4
+row 0                       0.0000     -0.0000      0.0000     -0.0000      0.0000
+row 1                       0.0338     -0.0562      0.0121     -0.0008      0.0336
+row 2                       0.0676     -0.1092      0.0243     -0.0015      0.0671
+
+--- the matching entries of y ---
+   y[0] =  -2.3608e-08
+   y[1] =       30.765
+   y[2] =       58.518
+
+Every column carries a factor of Delta, so every column vanishes at
+Delta = 0 and so does any prediction built from them.

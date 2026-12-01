@@ -1,0 +1,14 @@
+(alpha, rho0, k_p)                     factor   median V2bar
+2.6e-06, 2.3e-05, 150               0.0007536          20.25
+2.9e-06, 1.0e-05, 60                 0.004833          129.9
+3.5e-06, 5.0e-04, 30                0.0002333          6.269
+
+the three columns differ in magnitude by a factor of 21, and are
+exactly proportional to one another:
+   correlation of choice 2 with choice 1: 1.000000000000
+   correlation of choice 3 with choice 1: 1.000000000000
+
+A constant factor on one input is absorbed by that input's fitted
+coefficient, so no R2, RMSE or ranking depends on these values. What
+they do affect is the numerical value of any coefficient multiplying
+V2bar, so the constants are reported alongside the equations.

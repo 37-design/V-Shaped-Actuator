@@ -1,0 +1,10 @@
+one model, trained on 56 designs spanning the whole range,
+scored on 14 designs it never saw:
+
+   all held-out designs                 R2 0.9120
+   held-out stocky  (lambda <=  46.9)   R2 0.9960
+   held-out slender (lambda >   46.9)   R2 0.9009
+
+Both regimes are predicted well by the same model, so one force law
+covers the full slenderness range and all 70 designs are pooled.
+The regimes are two parts of one problem, not two problems.

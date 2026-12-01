@@ -1,0 +1,14 @@
+alpha / (rho0 k_p) = 0.000753623,  so  V2bar = 0.000753623 * v^2 * lambda^2
+
+Dimensionless variables (n = 5250 rows)
+
+            min        max      range      mean       std    median      CV %
+Delta    0.0000     2.5000     2.5000    1.2500    0.7314    1.2500   58.5156
+Q        0.5111     5.0294     4.5183    1.8413    1.1310    1.5689   61.4233
+lam      6.2194   134.1667   127.9472   49.8399   33.4254   46.8921   67.0656
+beta     2.3958    13.9688    11.5729    5.9974    2.6488    5.2926   44.1659
+V2bar    0.0117   961.7622   961.7504   90.3286  171.5813   20.2484  189.9523
+Fbar  -384.1509  6582.5886  6966.7395  362.2195  580.9003  188.6747  160.3725
+
+round-trip check: convert Fbar back to uN and compare with the raw force
+   largest absolute difference: 9.313e-10 uN

@@ -1,0 +1,15 @@
+Reference-configuration check, all 70 designs
+   designs whose first simulated point is exactly Delta = 0 : 70
+   largest |Fbar| at that point                             : 3.089e-05
+   drive range spanned by those designs: V2bar 0.012 to 961.8
+
+The force is zero at zero displacement for every design, across the
+whole voltage range -- not only for the unpowered ones. The reference
+configuration is therefore the thermally deformed equilibrium, and the
+STRONGER condition Fhat(0, V2bar, ...) = 0 is the physically correct
+one to impose.
+
+Both models enforce it exactly, by the envelope Fbar = Delta * g(x),
+not by a penalty. No voltage-dependent offset term is needed, and
+none is introduced -- adding one would be an unnecessary constraint
+inconsistent with the data.

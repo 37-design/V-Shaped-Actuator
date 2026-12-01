@@ -1,0 +1,8 @@
+Port verification, Euler-Bernoulli limit (beta_s = 0):
+   eta3 from the port : 12.5663706144
+   4*pi               : 12.5663706144
+   agree to 0.0e+00 -- the port reproduces the MATLAB modal parameters.
+
+   (all analytical evaluations use SILICON, never the steel of the MATLAB demo)
+   beta_s, E I/(kappa A G L^2) for test design : 3.31134585e-05
+   beta_s, (1+nu)/(5 lam^2)                    : 3.31134585e-05

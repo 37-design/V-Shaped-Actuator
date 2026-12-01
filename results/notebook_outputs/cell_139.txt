@@ -1,0 +1,22 @@
+Performance comparison on the 7 held-out designs
+
+                        Test R2  Test RMSE  Test MAE  Test RMSE (uN)               Complexity              Physics consistency
+Model                                                                                                                         
+Constrained polynomial   0.9838   119.5678   70.5196       8454.0819  126 fitted coefficients  exact: F(0) = 0 by construction
+Constrained symbolic     0.9848   115.8201   64.2901      23273.4214      22 expression nodes  exact: F(0) = 0 by construction
+
+
+All three splits (dimensionless force)
+
+                        train R2   val R2  test R2
+Constrained polynomial   0.99647  0.99426  0.98376
+Constrained symbolic     0.97776  0.99273  0.98477
+
+                        train RMSE  val RMSE  test RMSE
+Constrained polynomial       28.22     60.48     119.57
+Constrained symbolic         70.87     68.06     115.82
+
+                        train MAE  val MAE  test MAE
+Constrained polynomial      17.76    34.51     70.52
+Constrained symbolic        39.87    42.99     64.29
+

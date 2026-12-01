@@ -1,0 +1,12 @@
+standardisation statistics, from the 56 training designs only
+
+input        train mean       train sd        test mean          test sd
+Delta              1.25        0.73138             1.25          0.73138
+Q                 1.674        0.95725             2.98           1.2822
+lam              47.552         31.565           73.259           36.568
+beta             5.9915         2.6396           6.3545           2.3225
+V2bar            96.362         185.84           95.193           109.31
+
+The test columns differ from the training columns, as they should --
+they are different actuators. Those test statistics are printed here
+for information and are never used to transform anything.

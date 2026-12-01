@@ -1,0 +1,23 @@
+Degree sweep: ridge at its best alpha, against unregularised OLS
+
+        n_coef  best_alpha  ridge_train  ridge_val  ols_train  ols_val     gap
+degree                                                                        
+2            6         0.0       299.54     514.76     299.54   514.76   1.719
+3           21         0.0       159.04     266.52     159.04   266.52   1.676
+4           56        10.0        39.36      64.72      37.41   368.20   1.644
+5          126        10.0        28.22      60.48      23.02   633.97   2.143
+6          252       100.0        44.95      95.21      14.36   425.88   2.118
+7          462       100.0        42.81     126.23       9.89   303.37   2.949
+8          792       100.0        41.20     156.28       6.89   195.55   3.793
+9         1287        10.0        15.78     189.96       4.89   917.68  12.036
+10        2002        10.0        15.08     211.53       3.72  1040.67  14.023
+
+lowest validation RMSE at degree 5
+   degree 2  : train   299.54  val   514.76  gap x1.72   -> UNDERFIT
+   degree 5  : train    28.22  val    60.48  gap x2.14   -> SELECTED
+   degree 10 : train    15.08  val   211.53  gap x14.02   -> OVERFIT
+
+Note how much the two sweeps differ at high degree: unregularised
+validation RMSE reaches 1041 at degree 10, while ridge at the same
+degree reaches only 212. Most of the OLS blow-up is the conditioning
+failure of Step 3.3, not overfitting.

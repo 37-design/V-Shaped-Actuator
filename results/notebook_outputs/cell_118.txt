@@ -1,0 +1,17 @@
+BEST AND WORST TEST ACTUATORS, by per-design RMSE as % of peak
+
+polynomial  best  SF21  mid      monostable    0.96%   (Q=1.79, lam=53)
+            worst SF3   slender  bistable      4.80%   (Q=3.92, lam=129)
+symbolic    best  SF1   slender  monostable    1.15%   (Q=2.65, lam=86)
+            worst SF62  mid      bistable      6.07%   (Q=4.39, lam=34)
+analytical  best  SF1   slender  monostable    0.45%   (Q=2.65, lam=86)
+            worst SF20  slender  monostable   44.88%   (Q=1.80, lam=76)
+
+Do the two models find the same designs hard?
+   Spearman rank correlation of per-design error = -0.607
+   No -- the ranking is essentially unrelated, and on these seven
+   designs slightly inverted. The two models fail in DIFFERENT
+   places: the polynomial is weakest on the strongly bistable
+   designs, the symbolic law on the strongly driven slender ones.
+   With only 7 designs this correlation is very weakly determined,
+   so it is reported as an observation, not a finding.

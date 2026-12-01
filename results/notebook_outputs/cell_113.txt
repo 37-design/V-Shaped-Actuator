@@ -1,0 +1,22 @@
+CHECK 1 — per-beam force (FEA already divided by 2 on load)
+   tangent-stiffness ratio k_FEA(per beam) / k_analytical over 70 designs
+   median 0.775   IQR 0.659 .. 0.846   min 0.230   max 13.462
+   Spearman(ratio, V2bar) = -0.357
+   Spearman(ratio, lam  ) = -0.014
+   Spearman(ratio, Q    ) = -0.164
+
+   The division by two is the sample convention, applied once and uniformly.
+   If it closed the gap exactly the ratio would be 1 for every design. It
+   is not constant, so a residual per-design discrepancy remains; it is
+   reported, and nothing further is fitted or adjusted to remove it.
+
+CHECK 2 — reference state
+   analytical Fbar at Delta = 0, as a fraction of each design's peak:
+   median -0.0000, max |value| 0.0310 over the 7 test designs
+   The analytical branch already passes through the origin, so the
+   reference states agree and NO SHIFT IS APPLIED.
+
+CHECK 3 — shear
+   beta_s ranges 1.36e-05 to 6.31e-03 over the 70 designs
+   Timoshenko vs Euler-Bernoulli: median 0.23% of peak force, max 2.58%
+   The assumed Poisson ratio is therefore not load-bearing.

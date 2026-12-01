@@ -1,0 +1,6 @@
+<Figure size 1650x473 with 4 Axes>
+The optimum is interior in both parameters: neither the degree nor
+alpha sits at an edge of the grid, so the search range was wide enough.
+At the selected degree the alpha curve is U-shaped -- too little
+regularisation leaves the collinearity of Step 3.3 unchecked, too much
+shrinks genuine structure away.

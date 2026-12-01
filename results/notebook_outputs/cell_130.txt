@@ -1,0 +1,7 @@
+How far the prediction runs beyond the data, relative to the largest
+force actually simulated for that design:
+
+                        finite  median_growth  worst_growth
+model                                                      
+Constrained polynomial    True          6.837         8.213
+Constrained symbolic      True          6.043         7.511

@@ -1,0 +1,5 @@
+tree       : ('b', '+', ('b', '*', ('v', 1), ('u', 'sq', ('v', 0))), ('c', 3.0))
+reads as   : ((Q * square(Delta)) + 3)
+complexity : 6 nodes
+constants  : [3.0]
+evaluated  : [3.       3.002303 3.009211]   matches by hand: True

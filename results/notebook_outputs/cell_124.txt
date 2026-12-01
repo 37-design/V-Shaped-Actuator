@@ -1,0 +1,37 @@
+Per-design RMSE as % of that design's peak force
+
+by length class
+        pctpeak_PR       pctpeak_SR       pctpeak_analytical      
+            median count     median count             median count
+length                                                            
+mid           1.39     2       4.34     2              10.89     2
+slender       2.56     4       1.60     4               3.42     4
+stocky        1.66     1       2.33     1               2.53     1
+
+by stability class
+           pctpeak_PR       pctpeak_SR       pctpeak_analytical      
+               median count     median count             median count
+stability                                                            
+bistable         2.96     3       1.99     3               6.26     3
+monostable       1.79     4       2.48     4               8.63     4
+
+
+Pooled point-wise scores on each category, both models
+(pooled over all observations of the designs in the category)
+
+ grouping   category  n_designs      model     R2     RMSE      MAE
+   length        mid          2 polynomial 0.9954  55.9869  35.8289
+   length        mid          2   symbolic 0.9489 186.5240  98.1567
+   length    slender          4 polynomial 0.9798 152.8552 102.1357
+   length    slender          4   symbolic 0.9949  76.8646  57.9555
+   length     stocky          1 polynomial 0.9954  18.6361  13.4366
+   length     stocky          1   symbolic 0.9909  26.1724  21.8953
+stability   bistable          3 polynomial 0.9811 178.2661 134.1533
+stability   bistable          3   symbolic 0.9826 170.8969 109.2421
+stability monostable          4 polynomial 0.9941  34.4193  22.7943
+stability monostable          4   symbolic 0.9921  39.6320  30.5761
+
+The point-wise and per-design views can disagree: a category holding
+one very stiff design dominates its pooled RMSE while contributing
+only one value to the per-design median. Both are reported for that
+reason.

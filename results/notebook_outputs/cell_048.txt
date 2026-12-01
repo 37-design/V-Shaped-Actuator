@@ -1,0 +1,14 @@
+  degree p      fitted coefficients
+         1                        1
+         2                        6
+         3                       21
+         4                       56
+         5                      126
+         6                      252
+         7                      462
+         8                      792
+
+Every coefficient is estimated from the same 4200 training rows, drawn
+from only 56 independent actuator designs. Controlling that growth is
+the central difficulty of this model; Steps 3.3 and 3.5 address the
+two ways it goes wrong.

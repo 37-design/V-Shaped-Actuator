@@ -1,0 +1,7 @@
+Linear scaling demonstrated on the toy tree of Step 4.3:
+
+   envelope x raw tree       -> RMSE        565.3
+   envelope x (a*tree + b)   -> RMSE        237.1   (a = 46.83, b = -152.9)
+
+Identical structure; a large part of the error removed by two numbers
+the search never had to discover for itself.

@@ -1,0 +1,10 @@
+<Figure size 1584x462 with 3 Axes>
+residuals on held-out designs: mean +48.67, sd 109.2, skew +1.59
+
+per-design error, the five worst:
+    NRMSE      Q   lambda               stratum
+3   0.048  3.921  129.368  snap-through-slender
+29  0.030  4.838  112.324  snap-through-slender
+1   0.022  2.652   85.841     monotonic-slender
+20  0.019  1.804   75.625     monotonic-slender
+62  0.018  4.387   34.296      snap-through-mid

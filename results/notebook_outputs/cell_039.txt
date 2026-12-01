@@ -1,0 +1,6 @@
+Dataset composition by category
+       designs  points  stocky  mid  slender  monostable  bistable  reverses
+set                                                                         
+train       56    4200      20   19       17          52         4         7
+val          7     525       3    2        2           5         2         2
+test         7     525       1    2        4           4         3         3

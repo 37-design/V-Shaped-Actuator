@@ -1,0 +1,14 @@
+Convex hull of the 70 designs in the 4-D space of ['lam', 'Q', 'beta', 'V2bar']
+
+   hull vertices : 38 designs (54% of the dataset)
+   bounding-box anchors : 7 designs [23, 24, 28, 33, 43, 52, 58]
+   anchors that are genuine hull vertices : 7 of 7
+
+In four dimensions with only 70 points, more than half of them lie ON
+the hull. Training on every hull vertex is therefore impossible -- it
+would consume most of the dataset and leave nothing to test with. The
+bounding box is the practical, conservative surrogate: it guarantees
+that no held-out design is outside the training range on any single
+axis, which is a necessary condition for interpolation. Whether it is
+also sufficient -- whether held-out designs fall inside the training
+hull itself -- is measured directly after the split is made.

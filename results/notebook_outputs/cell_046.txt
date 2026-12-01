@@ -1,0 +1,11 @@
+Metrics used throughout
+
+   R2     = 1 - SS_res / SS_tot          on the dimensionless force
+   RMSE   = sqrt(mean((F - Fhat)^2))     dimensionless, and in µN
+   MAE    = mean(|F - Fhat|)             dimensionless, and in µN
+   NRMSE  = each design curve's own RMSE divided by its own peak |F|
+
+The last of these is reported because a single pooled RMSE is dominated
+by the stiffest designs in the set. NRMSE asks the fairer engineering
+question: for THIS actuator, what fraction of its own force range is
+the prediction wrong by?

@@ -1,0 +1,13 @@
+Adopted bistability threshold : bistable when Q = h/t >= 3.2
+Also used for stratification  : the observed sign reversal
+
+the two agree on 67 of 70 designs (95.7%); the 3 exceptions are all
+slender beams that reverse below the threshold:
+         Q  lambda
+beam              
+28    1.31  134.17
+31    2.47  104.92
+34    2.58   77.20
+
+   their slenderness runs 77 to 134, against a dataset median of 47.
+   false positives (called bistable but do not reverse): 0

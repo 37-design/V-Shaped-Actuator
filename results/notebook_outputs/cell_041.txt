@@ -1,0 +1,25 @@
+set                       X              y    designs
+train             (4200, 5)        (4200,)         56
+val                (525, 5)         (525,)          7
+test               (525, 5)         (525,)          7
+
+no design appears in more than one set: True
+
+--- necessary condition: coordinate-wise containment ---
+input                       train               validation                     test
+lam            6.219 -    134.167       6.492 -    110.703      22.306 -    129.368
+Q              0.511 -      5.029       0.649 -      4.865       1.469 -      4.838
+beta           2.396 -     13.969       3.131 -     12.459       4.161 -      9.847
+V2bar          0.012 -    961.762       0.741 -    127.056       4.498 -    276.535
+every held-out design inside the training range on every axis: True
+
+--- sufficient condition: inside the training CONVEX HULL ---
+   val    3 of  7 designs inside the training hull (43%)
+         outside: [32, 48, 51, 54]
+   test   3 of  7 designs inside the training hull (43%)
+         outside: [1, 3, 29, 62]
+
+Any held-out design inside the box but outside the hull is a mild
+extrapolation: within range on every axis separately, but in a corner
+of the space where no training design sits. Step 5.3 reports whether
+those designs are in fact harder, and Step 5.4 measures the severe case.

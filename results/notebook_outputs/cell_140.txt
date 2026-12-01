@@ -1,0 +1,11 @@
+Generalisation and cost
+
+                        train RMSE  val RMSE  test RMSE  complexity  fit time (s)  test / train
+Constrained polynomial      28.222    60.477    119.568         126       221.866         4.237
+Constrained symbolic        70.866    68.059    115.820          22      9137.953         1.634
+
+A test/train ratio near 1 means the model generalises about as well as
+it fits. A large ratio means the training score was flattering. A ratio
+below 1 only means the held-out designs happened to be easier than the
+training ones — with 7 test designs that is ordinary sampling
+variation, not evidence of anything.

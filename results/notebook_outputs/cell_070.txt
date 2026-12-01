@@ -1,0 +1,7 @@
+                             R2       RMSE       MAE       RMSE_uN       MAE_uN  median_NRMSE  worst_NRMSE  worst_design
+constrained polynomial                                                                                                  
+train                   0.99647   28.22236  17.76371   66449.25059  16901.66124       0.01708      0.05900          60.0
+val                     0.99426   60.47698  34.50917  161083.30940  57530.08693       0.02203      0.07806          54.0
+test                    0.98376  119.56778  70.51957    8454.08192   3789.93363       0.01918      0.04801           3.0
+
+Fbar at Delta = 0 on held-out designs: 0

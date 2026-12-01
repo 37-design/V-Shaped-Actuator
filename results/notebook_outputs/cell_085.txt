@@ -1,0 +1,9 @@
+engine defined. prescribed settings:
+
+   pop          1000
+   gens         400
+   tourn        6
+   max_size     28
+   parsimony    0.002
+   elite_frac   0.04
+   operators    ['+', '-', '*', '/', 'sq', 'cube', 'inv']

@@ -1,0 +1,3 @@
+configuration : {'pop': 1000, 'gens': 400, 'seeds': 6, 'tourn': 6, 'max_size': 28, 'parsimony': 0.002}
+envelope      : w = Delta, enforcing Fbar(0) = 0 exactly
+search space  : expressions over ['Delta', 'Q', 'lam', 'beta', 'V2bar']

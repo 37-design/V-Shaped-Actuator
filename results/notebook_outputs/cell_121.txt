@@ -1,0 +1,7 @@
+<Figure size 1452x770 with 6 Axes>
+The lower row is the derivative of the upper one. Where it dips below
+zero the reaction force is falling as the apex is pushed further --
+the negative-stiffness region that produces snap-through. Both
+data-driven models reproduce the dip; the question the table above
+answers is whether they put it in the right place and give it the
+right depth.

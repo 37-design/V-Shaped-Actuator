@@ -1,0 +1,7 @@
+model,split,R2,RMSE,MAE
+Constrained polynomial,train,0.99647,28.22,17.76
+Constrained polynomial,val,0.99426,60.48,34.51
+Constrained polynomial,test,0.98376,119.57,70.52
+Constrained symbolic,train,0.97776,70.87,39.87
+Constrained symbolic,val,0.99273,68.06,42.99
+Constrained symbolic,test,0.98477,115.82,64.29

@@ -1,0 +1,12 @@
+pooled candidates                       : 91
+distinct complexities                   : 28
+validation designs (the resampling unit): 7
+
+lowest validation RMSE   e_min =    67.85  at 26 nodes
+standard error of that            SE =    15.41
+one-standard-error band  e_min+SE =    83.25
+candidates inside the band              : 3
+simplest of those                       : 22 nodes
+
+rule "val"  would choose 26 nodes (val RMSE    67.85)
+rule "1se"  chooses      22 nodes (val RMSE    68.06)  <- used here

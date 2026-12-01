@@ -1,0 +1,69 @@
+Interior-only dataset split:
+Training designs: 56
+Validation designs: 7
+Extrapolation designs: 7
+Held-out hull anchors: [23, 24, 28, 33, 43, 52, 58]
+
+Polynomial regression refitted:
+Degree: 4
+Alpha: 0.0
+Coefficients: 56
+   gen   0   best 0.42020   size 13
+   gen  50   best 0.23170   size 13
+   gen 100   best 0.23170   size 13
+   gen 150   best 0.23170   size 13
+   gen 200   best 0.23170   size 13
+   gen 250   best 0.23170   size 13
+   gen 300   best 0.23170   size 13
+   gen 350   best 0.21808   size 21
+   gen 399   best 0.21808   size 21
+   gen   0   best 0.60705   size 20
+   gen  50   best 0.22623   size 12
+   gen 100   best 0.22623   size 12
+   gen 150   best 0.22623   size 12
+   gen 200   best 0.22623   size 12
+   gen 250   best 0.22623   size 12
+   gen 300   best 0.22623   size 12
+   gen 350   best 0.22623   size 12
+   gen 399   best 0.22623   size 12
+   gen   0   best 0.51671   size 5
+   gen  50   best 0.23978   size 16
+   gen 100   best 0.23978   size 16
+   gen 150   best 0.23978   size 16
+   gen 200   best 0.23978   size 16
+   gen 250   best 0.23864   size 20
+   gen 300   best 0.23864   size 20
+   gen 350   best 0.23864   size 20
+   gen 399   best 0.23864   size 20
+   gen   0   best 0.50594   size 8
+   gen  50   best 0.22465   size 15
+   gen 100   best 0.21670   size 17
+   gen 150   best 0.21670   size 17
+   gen 200   best 0.21137   size 19
+   gen 250   best 0.20358   size 23
+   gen 300   best 0.20358   size 23
+   gen 350   best 0.20358   size 23
+   gen 399   best 0.20358   size 23
+   gen   0   best 0.42183   size 14
+   gen  50   best 0.22822   size 13
+   gen 100   best 0.22822   size 13
+   gen 150   best 0.21732   size 21
+   gen 200   best 0.21732   size 21
+   gen 250   best 0.21732   size 21
+   gen 300   best 0.21732   size 21
+   gen 350   best 0.21732   size 21
+   gen 399   best 0.21732   size 21
+   gen   0   best 0.48030   size 11
+   gen  50   best 0.24853   size 10
+   gen 100   best 0.22622   size 12
+   gen 150   best 0.22199   size 21
+   gen 200   best 0.21919   size 19
+   gen 250   best 0.21919   size 19
+   gen 300   best 0.21919   size 19
+   gen 350   best 0.21919   size 19
+   gen 399   best 0.21919   size 19
+
+Symbolic regression refitted:
+Expression nodes: 15
+Fbar = Delta * [ +0.026479 * ((((3185 * Delta) - (V2bar - -5407)) * Q) * ((Delta + -0.8677)
+* Q)) +169.36 ]

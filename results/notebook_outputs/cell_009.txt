@@ -1,0 +1,13 @@
+rows                                             5250
+designs                                          70
+missing cells                                    0
+duplicate rows                                   0
+duplicated (design, displacement) pairs          0
+non-positive geometry values                     0
+negative voltages                                0
+sweeps of exactly 75 points                      70
+sweeps starting at d = 0                         70
+uniform displacement step within each design     True
+d_max / h, identical across designs              2.5
+largest |f| at d = 0 (uN)                        0.0002422763865
+largest |f| anywhere (uN)                        6720414.8
