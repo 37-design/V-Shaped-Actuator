@@ -1,0 +1,11 @@
+# Python 3.11 (notebook metadata)
+# Only NumPy and pandas versions are recorded in the saved output.
+numpy==2.4.6
+pandas==2.2.3
+scipy
+scikit-learn
+matplotlib
+openpyxl
+# Local notebook interface
+jupyterlab
+ipykernel
